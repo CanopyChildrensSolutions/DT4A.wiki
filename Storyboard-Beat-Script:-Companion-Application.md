@@ -8,7 +8,7 @@
 
 •	Using its past experiences with Jane, Twinkle states, “Mom Found.”
 
-•	Jane’s mother makes a sad face that is then captured by the HoloLens and selects what expression she is making in the companion application.
+•	Jane’s mother makes a sad face that is then captured by the HoloLens and selects what expression she is making in the companion application. Jane's mother noted expression the companion application triggers what animation the avatar does to provide a hint to Jane.
 
 •	Twinkle asks Jane in a sober voice accompanied by an exaggerated facial expression of sadness, what emotion is mom expressing? Jane is presented with 3 options (glad, sad, mad). She then selects Sad.
 
