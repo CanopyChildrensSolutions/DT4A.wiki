@@ -16,4 +16,4 @@
 •	Twinkle congratulates Jane and a notification of the correct answer is displayed below. The application notifies Jane that she can now move to the next quiz to determine another emotion expressed by Twinkle.
 
 **Technical challenges:**
-* Relies heavily on the Sentiment Analysis by Microsoft Cognitive Service API to be fairly accurate in determining the emotion of the person whom the user is interacting.
+* Relies heavily on the Sentiment Analysis by Microsoft Cognitive Service API to be fairly accurate in determining the emotion of the person with whom the user is interacting.
