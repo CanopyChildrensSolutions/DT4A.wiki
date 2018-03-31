@@ -14,3 +14,6 @@
 •	Jane’s mother makes a happy facial expression that is then captured by the HoloLens.
 
 •	Twinkle congratulates Jane and a notification of the correct answer is displayed below. The application notifies Jane that she can now move to the next quiz to determine another emotion expressed by Twinkle.
+
+Technical challenges:
+* Relies on Sentiment Anaylsis to be fairly accurate.
