@@ -13,4 +13,4 @@
 
 •	Jane’s mother makes a happy facial expression that is then captured by the HoloLens.
 
-•	Twinkle congratulates James in celebration and a notification of the correct answer is placed below. The application notifies Jane that she can now move to the next quiz to determine another emotion expressed by Twinkle.
+•	Twinkle congratulates Jane in celebration and a notification of the correct answer is placed below. The application notifies Jane that she can now move to the next quiz to determine another emotion expressed by Twinkle.
