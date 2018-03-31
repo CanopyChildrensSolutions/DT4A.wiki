@@ -15,4 +15,4 @@
 •	Twinkle congratulates Jane and a notification of the correct answer is displayed. The application notifies Jane that she can now move on to another expression.
 
 **Technical challenges:**
-* Relies heavily on networking capabilities.
+* Relies heavily on networking between devices.
