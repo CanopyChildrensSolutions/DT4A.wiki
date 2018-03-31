@@ -13,3 +13,6 @@
 •	Jane is presented with 3 options (glad, sad, mad). She then selects Sad.
 
 •	Twinkle congratulates Jane and a notification of the correct answer is displayed. The application notifies Jane that she can now move on to another expression.
+
+**Technical challenges:**
+* Relies heavily on the Sentiment Analysis by Microsoft Cognitive Service API to be fairly accurate in determining the emotion of the person whom the user is interacting.
