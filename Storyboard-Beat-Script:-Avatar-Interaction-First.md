@@ -16,4 +16,4 @@
 •	Twinkle congratulates Jane and a notification of the correct answer is displayed below. The application notifies Jane that she can now move to the next quiz to determine another emotion expressed by Twinkle.
 
 **Technical challenges:**
-* Relies on Sentiment Anaylsis to be fairly accurate.
+* Relies on Sentiment Anaylsis to be fairly accurate in determining the emotion of the person whom the user is interacting.
