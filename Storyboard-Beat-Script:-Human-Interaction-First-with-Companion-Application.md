@@ -13,3 +13,6 @@
 •	Twinkle asks Jane in a sober voice accompanied by an exaggerated facial expression of sadness, what emotion is mom expressing? Jane is presented with 3 options (glad, sad, mad). She then selects Sad.
 
 •	Twinkle congratulates Jane and a notification of the correct answer is displayed. The application notifies Jane that she can now move on to another expression.
+
+**Technical challenges:**
+* Relies heavily on networking capabilities.
